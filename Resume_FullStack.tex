@@ -1,0 +1,77 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[top=0.4in,bottom=0.35in,left=0.55in,right=0.55in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks,pdfusetitle,pdfauthor={Devansh Singh Jamwal}]{hyperref}
+\input{glyphtounicode}\pdfgentounicode=1
+\pagestyle{empty}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{2em}
+\setlist[itemize]{leftmargin=1.2em,label=\textbullet,itemsep=0.6pt,topsep=1.5pt,parsep=0pt,partopsep=0pt}
+\titleformat{\section}{\large\bfseries\scshape}{}{0em}{}[\vspace{-0.15em}\titlerule]
+\titlespacing*{\section}{0pt}{5pt}{3pt}
+\newcommand{\entry}[3]{\textbf{#1}#2\hfill #3\par}
+\newcommand{\sub}[2]{\textit{#1}\hfill #2\par}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Devansh Singh Jamwal}\\[3pt]
+Jammu, Jammu \& Kashmir, India \textbar{} 9103090901 \textbar{} \href{mailto:dsjamwal29@gmail.com}{dsjamwal29@gmail.com}\\[1pt]
+\href{https://GitHub: DSJamwal2004}{github.com/DSJamwal2004} \textbar{} \href{https://www.linkedin.com/in/devansh-singh-jamwal-11044629b/}{LinkedIn: devansh-singh-jamwal}
+\end{center}
+
+\section*{Summary}
+B.Tech Computer Science (AI/ML) student who builds and ships full-stack applications end to end: React and Next.js frontends, FastAPI and Express REST APIs, PostgreSQL and MongoDB data models, authentication, automated tests, CI and cloud deployment. Completed an AI internship with Infosys Springboard. Seeking Full-Stack, Backend, Frontend or Software Engineering internship and entry-level roles.
+
+\section*{Education}
+\entry{VIT Bhopal University}{ -- B.Tech in Computer Science and Engineering (AI/ML)}{2023 -- 2027}
+CGPA: 9.01
+
+\section*{Technical Skills}
+\textbf{Languages:} JavaScript, TypeScript, Python, SQL, C++, HTML, CSS\\
+\textbf{Frontend:} React, Next.js, Tailwind CSS, Vite\\
+\textbf{Backend:} Node.js, Express, FastAPI, REST APIs, JWT authentication, role-based access control, SQLAlchemy, Prisma, Alembic\\
+\textbf{Databases:} PostgreSQL, MongoDB, pgvector\\
+\textbf{DevOps \& Testing:} Docker, GitHub Actions (CI/CD), Vercel, Render, Git, pytest, Vitest, Jest, Playwright, Postman\\
+\textbf{AI Integration:} RAG, LLM APIs, scikit-learn
+
+\section*{Experience}
+\entry{Infosys Springboard}{ -- AI Intern}{Jul 2026 -- Sep 2026}
+\begin{itemize}
+\item Built \textbf{Traffic Vision AI}, a full-stack traffic monitoring and congestion-management platform for 20 road segments in Pune, as the internship project (\href{https://github.com/DSJamwal2004/Traffic_Vision_AI}{GitHub}, \href{https://traffic-vision-ai-green.vercel.app}{Live Demo}, \href{https://drive.google.com/file/d/1iWe6lRSy12OWlIJHuRf72VfdcgVyQ4Vr/view?usp=sharing}{Certificate}).
+\item Developed a React, TypeScript and Tailwind control-room UI with a live MapLibre congestion map, and an async FastAPI and PostgreSQL backend with JWT authentication, role-based operator access, alert and notification workflows.
+\item Integrated scikit-learn Random Forest forecasts (15, 30 and 60 minutes ahead) into the API, refusing predictions when recent sensor data is incomplete; implemented alerts that raise, escalate and auto-resolve.
+\item Wrote pytest, Vitest and Playwright suites (715 backend and 131 frontend tests) running in GitHub Actions; deployed the frontend on Vercel and the API on Render with a Neon PostgreSQL database.
+\end{itemize}
+
+\section*{Projects}
+\entry{ROJGAR Boat -- Local Services Marketplace}{ \normalfont (\href{https://github.com/DSJamwal2004/rojgar-boat}{GitHub}, \href{https://rojgar-boat.vercel.app}{Live Demo})}{2025}
+\begin{itemize}
+\item Built a MERN-stack marketplace connecting customers with nearby workers: Express 5 REST API, MongoDB and Mongoose data models, React and Tailwind frontend, and JWT authentication with customer, worker and admin roles.
+\item Implemented distance, availability, skill and price-based worker ranking with visible reasons, job posting and request workflows, reviews restricted to completed jobs, and an admin report-review queue.
+\item Covered the API with 51 Jest and Supertest backend tests and 5 frontend tests; deployed on Vercel, Render and MongoDB Atlas.
+\end{itemize}
+\entry{AdmitIQ -- College Discovery Platform}{ \normalfont (\href{https://github.com/DSJamwal2004/college-discovery}{GitHub}, \href{https://college-discovery-roan.vercel.app}{Live Demo})}{2026}
+\begin{itemize}
+\item Built a Next.js 16, TypeScript and Prisma application on PostgreSQL with typo-tolerant search (\texttt{pg\_trgm}), filters, side-by-side comparison, and weighted matching that shows its reasons.
+\item Added next-auth credential accounts with shortlists, an admin data desk with validated CSV import (dry run), audit log and source verification, and Vitest unit tests; deployed on Vercel.
+\end{itemize}
+\entry{MediBot v2 -- Health Information Assistant}{ \normalfont (\href{https://github.com/DSJamwal2004/ai-medibot-v2}{GitHub}, \href{https://medibot-v23.vercel.app}{Live Demo})}{2025}
+\begin{itemize}
+\item Built a Next.js and FastAPI application on PostgreSQL with pgvector: SQLAlchemy and Alembic migrations, hybrid search with cited answers over about 5,500 NIH and CDC articles, and Docker Compose.
+\item Implemented httpOnly cookie sessions, CSRF protection, user, clinician and admin roles, rate limiting, account deletion and a content-free audit log; 130 passing backend tests and CI on GitHub Actions; deployed on Vercel, Render and Neon.
+\end{itemize}
+\entry{PR-Pilot -- AI Pull-Request Reviewer (GitHub App)}{ \normalfont (\href{https://github.com/DSJamwal2004/PR-Pilot}{GitHub})}{2026}
+\begin{itemize}
+\item Built a FastAPI service handling signed GitHub webhooks, a PostgreSQL-backed job queue with a separate worker, Alembic migrations, a web UI and CLI; containerised with Docker and tested with 203 passing tests in CI.
+\end{itemize}
+
+\section*{Certifications \& Achievements}
+\textbf{Certifications:} Microsoft Azure Data Fundamentals (DP-900); OCI 2025 Certified Data Science Professional (Oracle); GenAI using IBM Watsonx (IBM)\\
+\textbf{Publication:} Co-author, ``PIPO: AI-Based Voice Assistant,'' IEEE Global AI Summit 2025 (\href{https://ieeexplore.ieee.org/document/11411619}{IEEE Xplore})\\
+\textbf{Achievements:} Economic Times GenAI Hackathon finalist (top 40 of 54,000+ participants); Smart India Hackathon 2025 internal-round finalist (led a team of 6)
+
+\end{document}
